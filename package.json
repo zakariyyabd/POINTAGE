@@ -1,0 +1,8 @@
+{
+  "name": "sme-depot-pointage",
+  "version": "1.2.0",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
